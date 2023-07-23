@@ -1,2 +1,5 @@
-Welcome to the Cocreating wiki!
-Share your 'individual' values, here. If we each join in this share, perhaps something good will result.
+    Welcome to the Cocreating wiki ...
+
+Feel free to share your values. 
+If you do, you will have begun 
+our positive collective experience.
